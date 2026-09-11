@@ -1,8 +1,6 @@
-# calas
+# CALAS
 
 FPGA / RISC-V build on a **PYNQ-Z2**, using **neoRV32** in Vivado.
-
-Not a polished product demo — a project I can reopen, rebuild, and keep changing. Still figuring how close I want to live to the metal; this is that side of the stack.
 
 ## What’s here
 
