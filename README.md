@@ -3,6 +3,10 @@
 Custom 32-bit RISC-V SoC on a **Xilinx PYNQ-Z2** (Zynq-7000), designed, synthesized, and deployed in programmable logic with a bridge into high-speed system DDR.
 Built around [NEORV32](https://github.com/stnolting/neorv32) (RV32IMC), with a custom AXI address-mask path so the softcore can boot and run from board DDR through the Zynq PS HP0 port.
 
+## Demo
+
+[▶ Watch the 30-second demo](media/calas-demo.mp4): NEORV32 bring-up on the PYNQ-Z2, the block diagram, the `axi_address_mask.v` simulation waveform, and the core blinking an LED while running from DDR.
+
 ## Architecture
 
 ```
@@ -28,6 +32,7 @@ This is the integration work that makes a fabric RISC-V core use the board’s D
 | `CALAS_export.srcs/` | HDL, constraints, sim, IP configs |
 | `axi_address_mask.v` | Custom AXI address remap (PL → DDR) |
 | `design_1_wrapper.bit` + `design_1.hwh` | Prebuilt bitstream + hardware handoff for PYNQ |
+| `media/calas-demo.mp4` | 30-second demo video |
 
 **Not** included: NEORV32 itself. Clone upstream and package the Vivado IP (below).
 
